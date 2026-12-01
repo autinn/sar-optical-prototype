@@ -1,0 +1,4 @@
+# Fig. 2 'Optical input (reference)' and the teacher of pixel distillation: the same model on optical images.
+base: em_web_lora.yaml
+name: metars_r1_vit_web_optical
+input: rgb

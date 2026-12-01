@@ -1,0 +1,6 @@
+# Table 1, 'MetaRS, DINOv3-sat. shared', WHU-OPT-SAR.
+base: em_metars_dinov3_sat.yaml
+name: metars_whu_e4_lora_shared_mbn
+dataset: whu
+data_root: data/whu
+norm: pooled              # training-split SAR statistics (the official constants are EarthMiss's)

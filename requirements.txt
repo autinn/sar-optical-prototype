@@ -1,0 +1,14 @@
+torch>=2.6
+torchvision>=0.21
+transformers>=4.56        # DINOv3 (gated on Hugging Face: accept the licence and set HF_TOKEN)
+huggingface_hub>=0.34
+numpy>=1.26
+pyyaml>=6.0
+tifffile>=2024.1
+imagecodecs>=2024.1
+requests>=2.31
+matplotlib>=3.8
+kmeans1d==0.5.0           # exact 1-D k-means, as the official MetaRS covariance mask
+modal>=1.0                # only to run scripts/ on Modal
+pytest>=8.0
+torchmetrics>=1.0         # tests only: reference implementation for the metric check

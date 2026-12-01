@@ -1,0 +1,3 @@
+# Table 1, 'MetaRS' (retrained), EarthMiss: the full method with base.yaml's defaults.
+base: ../base.yaml
+name: metars_r6_full

@@ -1,0 +1,5 @@
+# Sec. 3.2, random orthogonal anchors, EarthMiss (34.7): is class separation alone enough?
+base: em_optical.yaml
+name: metars_r1_vit_web_proto_nce_rand
+proto_source: random
+proto_path: null

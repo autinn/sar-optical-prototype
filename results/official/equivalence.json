@@ -1,0 +1,341 @@
+{
+ "data": [
+  {
+   "split": "train",
+   "city": "America-Eugene",
+   "tile": "America-Eugene_clip_0_10.tif",
+   "rgb_maxabs_stretched": 2.384185791015625e-07,
+   "rgb_meanabs_stretched": 3.5149430033243334e-08,
+   "rgb_maxabs_raw": 2.384185791015625e-07,
+   "rgb_meanabs_raw": 3.5149430033243334e-08,
+   "sar_maxabs": 0.00091552734375,
+   "mask_agree": 1.0,
+   "off_rgb_range": [
+    -1.6225730180740356,
+    1.960060954093933
+   ]
+  },
+  {
+   "split": "train",
+   "city": "America-Louisville",
+   "tile": "America-Kentucky_clip_0_2.tif",
+   "rgb_maxabs_stretched": 2.384185791015625e-07,
+   "rgb_meanabs_stretched": 2.1766778601772785e-08,
+   "rgb_maxabs_raw": 2.384185791015625e-07,
+   "rgb_meanabs_raw": 2.1766778601772785e-08,
+   "sar_maxabs": 0.0009148120880126953,
+   "mask_agree": 1.0,
+   "off_rgb_range": [
+    -1.6225730180740356,
+    1.960060954093933
+   ]
+  },
+  {
+   "split": "train",
+   "city": "French-Paris",
+   "tile": "French-Paris_clip_0_10.tif",
+   "rgb_maxabs_stretched": 2.384185791015625e-07,
+   "rgb_meanabs_stretched": 3.3252252507054436e-08,
+   "rgb_maxabs_raw": 2.384185791015625e-07,
+   "rgb_meanabs_raw": 3.3252252507054436e-08,
+   "sar_maxabs": 0.0009139776229858398,
+   "mask_agree": 1.0,
+   "off_rgb_range": [
+    -1.6225730180740356,
+    1.960060954093933
+   ]
+  },
+  {
+   "split": "train",
+   "city": "Morocco-Casablanca",
+   "tile": "Morocco-Casablanca_clip_10_13.tif",
+   "rgb_maxabs_stretched": 2.384185791015625e-07,
+   "rgb_meanabs_stretched": 3.8543859659512236e-08,
+   "rgb_maxabs_raw": 2.384185791015625e-07,
+   "rgb_meanabs_raw": 3.8543859659512236e-08,
+   "sar_maxabs": 0.0009138584136962891,
+   "mask_agree": 1.0,
+   "off_rgb_range": [
+    -1.499260425567627,
+    1.960060954093933
+   ]
+  },
+  {
+   "split": "train",
+   "city": "Nanjing",
+   "tile": "Nanjing_clip_0_2.tif",
+   "rgb_maxabs_stretched": 2.384185791015625e-07,
+   "rgb_meanabs_stretched": 2.3392624726170652e-08,
+   "rgb_maxabs_raw": 2.384185791015625e-07,
+   "rgb_meanabs_raw": 2.3392624726170652e-08,
+   "sar_maxabs": 0.0009164810180664062,
+   "mask_agree": 1.0,
+   "off_rgb_range": [
+    -1.6225730180740356,
+    1.960060954093933
+   ]
+  },
+  {
+   "split": "train",
+   "city": "Netherlands-Rotterdam",
+   "tile": "Netherlands-Rotterdam_clip_10_10band0.tif",
+   "rgb_maxabs_stretched": 15.076101303100586,
+   "rgb_meanabs_stretched": 1.2112622261047363,
+   "rgb_maxabs_raw": 8.178937911987305,
+   "rgb_meanabs_raw": 0.010653849691152573,
+   "sar_maxabs": 0.0009152889251708984,
+   "mask_agree": 1.0,
+   "off_rgb_range": [
+    -1.5814688205718994,
+    16.78474998474121
+   ]
+  },
+  {
+   "split": "train",
+   "city": "Netherlands-Rotterdam",
+   "tile": "Netherlands-Rotterdam_clip_10_10band1.tif",
+   "rgb_maxabs_stretched": 15.076101303100586,
+   "rgb_meanabs_stretched": 1.2112622261047363,
+   "rgb_maxabs_raw": 8.178937911987305,
+   "rgb_meanabs_raw": 0.010653849691152573,
+   "sar_maxabs": 0.000441819429397583,
+   "mask_agree": 1.0,
+   "off_rgb_range": [
+    -1.5814688205718994,
+    16.78474998474121
+   ]
+  },
+  {
+   "split": "train",
+   "city": "Netherlands-Rotterdam",
+   "tile": "Netherlands-Rotterdam_clip_10_10band2.tif",
+   "rgb_maxabs_stretched": 15.076101303100586,
+   "rgb_meanabs_stretched": 1.2112622261047363,
+   "rgb_maxabs_raw": 8.178937911987305,
+   "rgb_meanabs_raw": 0.010653849691152573,
+   "sar_maxabs": 0.0008977651596069336,
+   "mask_agree": 1.0,
+   "off_rgb_range": [
+    -1.5814688205718994,
+    16.78474998474121
+   ]
+  },
+  {
+   "split": "train",
+   "city": "Singapore",
+   "tile": "Singapore_clip_0_11.tif",
+   "rgb_maxabs_stretched": 2.384185791015625e-07,
+   "rgb_meanabs_stretched": 4.5935763637316995e-08,
+   "rgb_maxabs_raw": 2.384185791015625e-07,
+   "rgb_meanabs_raw": 4.5935763637316995e-08,
+   "sar_maxabs": 0.0009136199951171875,
+   "mask_agree": 1.0,
+   "off_rgb_range": [
+    -1.6225730180740356,
+    1.960060954093933
+   ]
+  },
+  {
+   "split": "test",
+   "city": "America-NewYork",
+   "tile": "America-NewYork_clip_0_3.tif",
+   "rgb_maxabs_stretched": 2.384185791015625e-07,
+   "rgb_meanabs_stretched": 3.196917575110092e-08,
+   "rgb_maxabs_raw": 2.384185791015625e-07,
+   "rgb_meanabs_raw": 3.196917575110092e-08,
+   "sar_maxabs": 0.0009150505065917969,
+   "mask_agree": 1.0,
+   "off_rgb_range": [
+    -1.534483551979065,
+    1.960060954093933
+   ]
+  },
+  {
+   "split": "test",
+   "city": "Japan-Hakodate",
+   "tile": "Japan-Hokkaido_clip_0_5.tif",
+   "rgb_maxabs_stretched": 2.384185791015625e-07,
+   "rgb_meanabs_stretched": 4.589621838135827e-08,
+   "rgb_maxabs_raw": 2.384185791015625e-07,
+   "rgb_meanabs_raw": 4.589621838135827e-08,
+   "sar_maxabs": 0.0009143948554992676,
+   "mask_agree": 1.0,
+   "off_rgb_range": [
+    -1.6225730180740356,
+    1.960060954093933
+   ]
+  },
+  {
+   "split": "test",
+   "city": "Peru-Callao",
+   "tile": "Peru-Callao_clip_10_10.tif",
+   "rgb_maxabs_stretched": 2.384185791015625e-07,
+   "rgb_meanabs_stretched": 4.360165561934082e-08,
+   "rgb_maxabs_raw": 2.384185791015625e-07,
+   "rgb_meanabs_raw": 4.360165561934082e-08,
+   "sar_maxabs": 0.0008887052536010742,
+   "mask_agree": 1.0,
+   "off_rgb_range": [
+    -1.0197116136550903,
+    1.960060954093933
+   ]
+  }
+ ],
+ "params": {
+  "official": 761,
+  "ours": 761,
+  "mapped": 761
+ },
+ "model": {
+  "eval_sar_prob": {
+   "maxabs": 0.0,
+   "rel": 0.0
+  },
+  "eval_sar_logits_test_path": {
+   "maxabs": 0.0,
+   "rel": 0.0
+  },
+  "loss_terms": {
+   "sarce_loss": {
+    "official": 1.5408170223236084,
+    "ours": 1.5408170223236084,
+    "absdiff": 0.0
+   },
+   "rgbce_loss": {
+    "official": 0.6178529262542725,
+    "ours": 0.6178516149520874,
+    "absdiff": 1.3113021850585938e-06
+   },
+   "fusece_loss": {
+    "official": 0.7885826230049133,
+    "ours": 0.7885826230049133,
+    "absdiff": 0.0
+   },
+   "mmr_loss": {
+    "official": 0.13395456969738007,
+    "ours": 0.13395456969738007,
+    "absdiff": 0.0
+   },
+   "mse_loss": {
+    "official": 0.005609387531876564,
+    "ours": 0.005609387531876564,
+    "absdiff": 0.0
+   }
+  },
+  "loss_total": {
+   "official": 3.0868163108825684,
+   "ours": 3.0868148803710938
+  },
+  "grad_worst": [
+   {
+    "official": "en_content.resnet.layer2.3.bn3.bias",
+    "ours": "meta_enc.layer2.3.bn3.bias",
+    "maxabs": 9.592622518539429e-08,
+    "rel": 0.742754778182186,
+    "norm": 4.160966398103483e-07
+   },
+   {
+    "official": "en_content.resnet.layer1.2.bn3.bias",
+    "ours": "meta_enc.layer1.2.bn3.bias",
+    "maxabs": 6.663613021373749e-07,
+    "rel": 0.310781289836621,
+    "norm": 4.680820438807132e-06
+   },
+   {
+    "official": "en_rgb.resnet.layer3.4.bn2.bias",
+    "ours": "enc.rgb.layer3.4.bn2.bias",
+    "maxabs": 0.0017256338614970446,
+    "rel": 0.012396224309465095,
+    "norm": 0.14562693238258362
+   },
+   {
+    "official": "en_rgb.resnet.layer3.4.conv2.weight",
+    "ours": "enc.rgb.layer3.4.conv2.weight",
+    "maxabs": 0.0018408996984362602,
+    "rel": 0.01180696233524359,
+    "norm": 0.8733586072921753
+   },
+   {
+    "official": "en_rgb.resnet.layer3.4.conv1.weight",
+    "ours": "enc.rgb.layer3.4.conv1.weight",
+    "maxabs": 0.0006097270816098899,
+    "rel": 0.009281798542560357,
+    "norm": 0.9485452771186829
+   },
+   {
+    "official": "en_rgb.resnet.layer3.4.bn1.bias",
+    "ours": "enc.rgb.layer3.4.bn1.bias",
+    "maxabs": 0.0003712177276611328,
+    "rel": 0.008201600745688473,
+    "norm": 0.15664111077785492
+   },
+   {
+    "official": "en_rgb.resnet.layer3.4.bn1.weight",
+    "ours": "enc.rgb.layer3.4.bn1.weight",
+    "maxabs": 0.0005898326635360718,
+    "rel": 0.007509287078444847,
+    "norm": 0.23964087665081024
+   },
+   {
+    "official": "en_rgb.resnet.bn1.bias",
+    "ours": "enc.rgb.bn1.bias",
+    "maxabs": 0.0003266129642724991,
+    "rel": 0.00688390235787209,
+    "norm": 0.06011144444346428
+   },
+   {
+    "official": "en_rgb.resnet.layer3.3.conv2.weight",
+    "ours": "enc.rgb.layer3.3.conv2.weight",
+    "maxabs": 0.0001594854984432459,
+    "rel": 0.006816923464872908,
+    "norm": 0.9078385829925537
+   },
+   {
+    "official": "en_rgb.resnet.layer3.3.bn2.bias",
+    "ours": "enc.rgb.layer3.3.bn2.bias",
+    "maxabs": 0.00020012538880109787,
+    "rel": 0.0061175456582917,
+    "norm": 0.12880119681358337
+   },
+   {
+    "official": "en_rgb.resnet.layer3.3.conv1.weight",
+    "ours": "enc.rgb.layer3.3.conv1.weight",
+    "maxabs": 0.0002503099385648966,
+    "rel": 0.006013859884158785,
+    "norm": 0.9380994439125061
+   },
+   {
+    "official": "en_rgb.resnet.layer3.4.bn2.weight",
+    "ours": "enc.rgb.layer3.4.bn2.weight",
+    "maxabs": 0.0011304899817332625,
+    "rel": 0.005837890179931211,
+    "norm": 0.2167857438325882
+   },
+   {
+    "official": "en_rgb.resnet.layer3.3.bn2.weight",
+    "ours": "enc.rgb.layer3.3.bn2.weight",
+    "maxabs": 0.0003236941993236542,
+    "rel": 0.005801856500794386,
+    "norm": 0.19572709500789642
+   },
+   {
+    "official": "en_rgb.resnet.layer3.3.conv3.weight",
+    "ours": "enc.rgb.layer3.3.conv3.weight",
+    "maxabs": 0.00023884419351816177,
+    "rel": 0.0057483896735596235,
+    "norm": 0.7370237112045288
+   },
+   {
+    "official": "en_rgb.resnet.layer2.0.bn2.bias",
+    "ours": "enc.rgb.layer2.0.bn2.bias",
+    "maxabs": 0.00023667700588703156,
+    "rel": 0.005580543100805107,
+    "norm": 0.11723222583532333
+   }
+  ],
+  "grad_rel_median": 4.028904274733425e-05,
+  "grad_missing": [],
+  "grad_n": 761,
+  "bn_running_mean_rel_max": 7.361745718494911e-06
+ }
+}

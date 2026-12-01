@@ -1,0 +1,6 @@
+# Table 1, 'ResNet-50, SAR only' (retrained), WHU-OPT-SAR.
+base: em_resnet_sar.yaml
+name: metars_whu_r1_baseline
+dataset: whu
+data_root: data/whu
+norm: pooled              # training-split SAR statistics (the official constants are EarthMiss's)

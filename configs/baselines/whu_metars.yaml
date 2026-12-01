@@ -1,0 +1,6 @@
+# Table 1, 'MetaRS' (retrained), WHU-OPT-SAR.
+base: em_metars.yaml
+name: metars_whu_r6_full
+dataset: whu
+data_root: data/whu
+norm: pooled              # training-split SAR statistics (the official constants are EarthMiss's)

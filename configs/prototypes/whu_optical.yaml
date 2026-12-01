@@ -1,0 +1,6 @@
+# Tables 1-2, '+ class prototypes' / 'Optical', WHU-OPT-SAR, all labels.
+base: em_optical.yaml
+name: metars_whu_r1_vit_web_proto_nce
+dataset: whu
+data_root: data/whu
+norm: pooled              # training-split SAR statistics (the official constants are EarthMiss's)

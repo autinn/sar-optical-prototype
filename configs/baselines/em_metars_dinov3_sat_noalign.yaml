@@ -1,0 +1,5 @@
+# Sec. 3.1, the same without the two MetaRS alignment losses (31.7 -> 32.6).
+base: em_metars_dinov3_sat.yaml
+name: metars_e4_noalign
+mmr: false
+mse: false

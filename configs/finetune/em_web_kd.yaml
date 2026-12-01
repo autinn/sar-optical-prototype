@@ -1,0 +1,6 @@
+# Table 1, '+ pixel distillation', EarthMiss: KL to the optical model's per-pixel probabilities
+# (kd_path: python -m sar_optical_prototype.distill on em_web_optical's final.pt).
+base: em_web_lora.yaml
+name: metars_r1_vit_web_kd
+kd_weight: 1.0
+kd_path: train_soft_optical.npy

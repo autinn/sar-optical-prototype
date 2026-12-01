@@ -1,0 +1,74 @@
+# Shared settings of every run (the MetaRS training recipe). Each config sets `base:` to this file, directly or
+# through another config, and overrides only what differs. Keys are read by sar_optical_prototype/train.py.
+
+name: base
+dataset: earthmiss         # earthmiss | whu; must match the EO_DATASET environment variable
+data_root: data/earthmiss  # arrays from sar_optical_prototype.data.earthmiss / .whu; relative to the repository
+norm: official             # SAR standardisation: official (EarthMiss constants) | pooled (training split; WHU)
+z_clip: 10.0               # pooled only: clip standardised SAR at +-z_clip
+rgb_norm: imagenet         # optical standardisation: imagenet | sat (DINOv3 SAT-493M statistics)
+train_limit: null          # first n tiles only (smoke tests)
+val_limit: null
+crop: 512
+augment: true              # random flip and 90-degree rotations, shared by SAR, optical and mask
+input: sar                 # sar | rgb (the optical-input reference model)
+
+# model (models/segmenter.py)
+optical: true              # train with the optical modality (MetaRS co-training)
+specific: true             # modality-specific encoders f_s^i (ResNet-50)
+meta: true                 # weight-shared encoder f_c
+ibn_specific: false        # IBN-style instance norms in the specific encoders
+ibn_meta: true             # IBN-style instance norms in the shared encoder (needed for the covariance loss)
+mmr: true                  # MetaRS covariance alignment loss
+mse: true                  # MetaRS feature MSE between modalities
+reg_decoder: true          # MetaRS training-only regularisation decoder
+alpha: 1.25                # weight of the MSE loss
+mse_stages: [3, 4]         # encoder stages the MSE is applied to
+pretrained: v1             # ResNet-50 ImageNet weights: v1 (as the official code) | false
+shared_encoder: resnet     # resnet | dinov3_lora (frozen DINOv3 ViT-L/16 + LoRA, SAR through a 1x1 conv to 3 channels)
+vit_model: facebook/dinov3-vitl16-pretrain-sat493m   # or -lvd1689m (web); gated on HF (HF_TOKEN); tiny = test stand-in
+vit_taps: [4, 11, 17, 23]  # ViT blocks (0-indexed) assembled into the feature pyramid
+lora_rank: 8               # 0 = frozen encoder
+lora_alpha: 16
+lora_dropout: 0.05
+fusion_modality_bn: false  # MetaRS fusion keeps BatchNorm statistics per modality (needed with a ViT shared encoder)
+compile_vit: false         # include the HF backbone in torch.compile
+
+# class-prototype alignment (prototypes/loss.py)
+proto_weight: 0.0          # 0 = off
+proto_path: null           # prototypes/compute.py output, relative to data_root
+proto_source: optical      # optical | sar | random (orthonormal anchors, no file)
+proto_random_seed: 0
+proto_loss: infonce        # infonce (eq. 1: pull to own prototype, push from the others) | cos (attraction only)
+proto_tau: 0.03
+proto_purity: 0.5          # a token's class must cover at least this share of its 16 x 16 pixels
+proto_max_blank: 0.5       # tokens with more blank SAR than this are skipped
+
+# pixel distillation (distill.py)
+kd_weight: 0.0             # 0 = off
+kd_path: null              # the optical teacher's soft labels, relative to data_root
+
+# MetaRS covariance mask (baselines/metars/covariance.py)
+meta_start_step: 1600      # official begin_mmr_iter: compute the mask here, apply the alignment losses from then on
+mask_clusters: 10          # k of the 1-D k-means
+mask_rule: all_but_lowest  # all_but_lowest | highest | official
+mask_tiles: 200            # training tiles the mask is computed on (seeded subset)
+mask_crop: null            # centre crop for that pass (null = whole tiles)
+
+# optimisation
+steps: 15000
+batch_size: 8
+lr: 1.0e-4
+lr_vit: null               # LR of LoRA + pyramid parameters (null = lr)
+weight_decay: 0.05
+poly_power: 0.9            # poly schedule, as the official code
+warmup: 0
+clip: null                 # gradient-norm clipping; null = none
+amp: true                  # bf16 autocast on CUDA
+channels_last: true
+compile: true              # torch.compile the training forward (speed only)
+workers: 4
+eval_batch_size: 4
+log_every: 50
+eval_every: 1500           # SAR-only validation; best.pt = highest validation mIoU (the paper reports final.pt)
+ckpt_every: 1500

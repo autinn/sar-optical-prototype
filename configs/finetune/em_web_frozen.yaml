@@ -1,0 +1,4 @@
+# Table 1, 'DINOv3-web, frozen', EarthMiss: no LoRA (only the pyramid and decoder train).
+base: em_web_lora.yaml
+name: metars_r1_vit_web_frozen
+lora_rank: 0

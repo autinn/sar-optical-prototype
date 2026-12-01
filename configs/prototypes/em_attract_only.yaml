@@ -1,0 +1,7 @@
+# Sec. 2.3, attraction-only loss (no push from the other prototypes): collapses all classes onto one direction.
+base: ../finetune/em_web_lora.yaml
+name: metars_r1_vit_web_proto
+proto_weight: 1.5
+proto_path: prototypes_web_l23.pt
+proto_source: optical
+proto_loss: cos

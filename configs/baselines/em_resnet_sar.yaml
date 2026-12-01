@@ -1,0 +1,12 @@
+# Table 1, 'ResNet-50, SAR only' (retrained), EarthMiss.
+base: ../base.yaml
+name: metars_r1_baseline
+optical: false
+specific: true
+meta: false
+ibn_specific: true
+ibn_meta: false
+mmr: false
+mse: false
+reg_decoder: false
+alpha: 0.0

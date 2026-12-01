@@ -1,0 +1,12 @@
+# Table 2, 'WHU, 10% of scenes', plain.
+base: ../finetune/whu_web_lora.yaml
+name: metars_whu_r1_vit_web_scenes10
+# 10% of the training scenes, class mix held fixed (python -m sar_optical_prototype.data.whu scenes)
+train_cities:
+  - NH49E001013
+  - NH49E003024
+  - NH49E009024
+  - NH49E012020
+  - NH50E010004
+  - NH50E011002
+  - NI49E021010

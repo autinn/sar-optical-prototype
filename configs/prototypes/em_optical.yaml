@@ -1,0 +1,9 @@
+# Tables 1-2, '+ class prototypes' / 'Optical', EarthMiss: eq. 1 with frozen optical prototypes of block 23.
+# proto_path: python -m sar_optical_prototype.prototypes.compute (relative to data_root).
+base: ../finetune/em_web_lora.yaml
+name: metars_r1_vit_web_proto_nce
+proto_weight: 0.5
+proto_path: prototypes_web_l23.pt
+proto_source: optical
+proto_loss: infonce
+proto_tau: 0.03

@@ -1,0 +1,4 @@
+# Table 2, 'SAR' control, WHU-OPT-SAR, all labels.
+base: whu_optical.yaml
+name: metars_whu_r1_vit_web_proto_nce_sar
+proto_source: sar

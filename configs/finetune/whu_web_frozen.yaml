@@ -1,0 +1,6 @@
+# Table 1, 'DINOv3-web, frozen', WHU-OPT-SAR.
+base: em_web_frozen.yaml
+name: metars_whu_r1_vit_web_frozen
+dataset: whu
+data_root: data/whu
+norm: pooled              # training-split SAR statistics (the official constants are EarthMiss's)

@@ -1,0 +1,6 @@
+# Table 1, 'MetaRS, DINOv3-sat. shared', EarthMiss: the shared encoder replaced by DINOv3-sat + LoRA.
+base: em_metars.yaml
+name: metars_e4_lora_shared_mbn
+shared_encoder: dinov3_lora
+rgb_norm: sat
+fusion_modality_bn: true

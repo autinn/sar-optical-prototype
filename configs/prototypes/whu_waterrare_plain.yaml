@@ -1,0 +1,15 @@
+# Table 2, 'WHU, Water made rare', plain.
+base: ../finetune/whu_web_lora.yaml
+name: metars_whu_r1_vit_web_waterrare
+# Water labels kept only in these scenes (0.7% of labelled pixels, the share of Agricultural in EarthMiss)
+# and hidden elsewhere (python -m sar_optical_prototype.data.whu scenes)
+hide_class: Water
+hide_keep_cities:
+  - NH49E006014
+  - NH49E009012
+  - NH49E010020
+  - NH49E012020
+  - NH49E013007
+  - NH49E014007
+  - NH50E012004
+  - NI49E024017

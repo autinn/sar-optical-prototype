@@ -1,0 +1,17 @@
+# Table 2, 'WHU, Water made rare', SAR prototypes, computed with Water hidden as in training
+# (prototypes.compute --hide-config configs/prototypes/whu_waterrare_plain.yaml).
+base: whu_sar.yaml
+name: metars_whu_r1_vit_web_proto_nce_sar_waterrare
+proto_path: prototypes_web_l23_waterrare.pt
+# Water labels kept only in these scenes (0.7% of labelled pixels, the share of Agricultural in EarthMiss)
+# and hidden elsewhere (python -m sar_optical_prototype.data.whu scenes)
+hide_class: Water
+hide_keep_cities:
+  - NH49E006014
+  - NH49E009012
+  - NH49E010020
+  - NH49E012020
+  - NH49E013007
+  - NH49E014007
+  - NH50E012004
+  - NI49E024017

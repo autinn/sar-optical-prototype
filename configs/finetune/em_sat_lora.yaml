@@ -1,0 +1,13 @@
+# Table 1, 'DINOv3-sat. + LoRA', EarthMiss: SAR only, one DINOv3 encoder + Semantic FPN.
+base: ../base.yaml
+name: metars_r1_vit
+optical: false
+specific: false
+meta: true
+ibn_specific: false
+ibn_meta: false
+mmr: false
+mse: false
+reg_decoder: false
+alpha: 0.0
+shared_encoder: dinov3_lora
