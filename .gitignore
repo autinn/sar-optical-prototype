@@ -7,8 +7,8 @@ __pycache__/
 .env
 
 # data, checkpoints and run outputs (prototypes and checkpoints are on the Hugging Face Hub)
-data/
-runs*/
+/data/
+/runs*/
 *.pt
 *.pth
 *.npy
